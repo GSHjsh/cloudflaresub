@@ -1012,6 +1012,8 @@ function renderClash(nodes) {
     `mixed-port: 7890`,
     `allow-lan: false`,
     `mode: rule`,
+    `unified-delay: true`,
+    `tcp-concurrent: true`,
     `log-level: info`,
     `ipv6: true`,
     ``,
